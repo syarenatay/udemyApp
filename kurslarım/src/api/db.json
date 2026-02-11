@@ -1,0 +1,76 @@
+{
+  "courses": [
+    {
+      "id": "2",
+      "title": "TypeScript Kursu",
+      "price": 149,
+      "description": "TypeScript ile güçlü ve güvenli kod yazmayı öğrenin."
+    },
+    {
+      "id": "3",
+      "title": "Node.js Kursu",
+      "price": 179,
+      "description": "Node.js ile backend geliştirmeye giriş yapın."
+    },
+    {
+      "id": "4",
+      "title": "Spring Boot Masterclass",
+      "price": 249,
+      "description": "Java ve Spring Boot ile kurumsal seviyede backend uygulamaları geliştirmeyi öğrenin."
+    },
+    {
+      "id": "5",
+      "title": "Docker ve Kubernetes",
+      "price": 199,
+      "description": "Uygulamalarınızı konteynerize edin ve Kubernetes ile yönetin."
+    },
+    {
+      "id": "6",
+      "title": "Microservices Mimarisi",
+      "price": 299,
+      "description": "Kafka, Redis ve API Gateway kullanarak ölçeklenebilir sistemler tasarlayın."
+    },
+    {
+      "id": "7",
+      "title": "Keycloak ile Kimlik Yönetimi",
+      "price": 159,
+      "description": "Uygulamalarınızda OAuth2 ve OpenID Connect protokollerini kullanarak güvenliği sağlayın."
+    },
+    {
+      "id": "8",
+      "title": "Redis ile Caching",
+      "price": 129,
+      "description": "Spring Boot uygulamalarında Redis kullanarak performans optimizasyonu yapmayı ve veri önbelleğe almayı öğrenin."
+    },
+    {
+      "id": "9",
+      "title": "Kafka Event Streaming",
+      "price": 279,
+      "description": "Dağıtık sistemlerde mesaj kuyrukları ve olay tabanlı mimari (Event-Driven) kurmayı Apache Kafka ile keşfedin."
+    },
+    {
+      "id": "10",
+      "title": "PostgreSQL Derinlemesine",
+      "price": 149,
+      "description": "İlişkisel veritabanı tasarımı, indeksleme stratejileri ve karmaşık SQL sorguları ile veritabanı yönetimi."
+    },
+    {
+      "id": "11",
+      "title": "DevOps Temelleri",
+      "price": 189,
+      "description": "CI/CD süreçleri, Jenkins ve Gitlab CI ile otomatize edilmiş yazılım yaygınlaştırma döngüsünü kavrayın."
+    },
+    {
+      "id": "12",
+      "title": "Clean Code ve Tasarım Desenleri",
+      "price": 159,
+      "description": "Okunabilir, sürdürülebilir ve modüler kod yazma sanatı ile SOLID prensiplerini projelerinize uygulayın."
+    },
+    {
+      "id": "be66",
+      "title": "342423",
+      "price": 322,
+      "description": "23423"
+    }
+  ]
+}

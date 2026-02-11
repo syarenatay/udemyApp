@@ -1,0 +1,108 @@
+body {
+  background-color: #f4f7f6; /* Hafif grimsi, göz yormayan arka plan */
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1600px; /* Çok devasa ekranlarda dağılmaması için geniş bir sınır */
+  margin: 0 auto; /* Geniş ekranlarda içeriği ortalar */
+  padding: 40px 20px;
+}
+.main-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-weight: 800;
+  color: #1a1a1a;
+  letter-spacing: -1px;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  /* max-width: 350px; */
+  height: 100%;
+  border: 1px solid green;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: gainsboro;
+}
+
+.course-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.card {
+  width: 350px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  /* İçerik taşsa bile kartın genişliğinin 350px kalmasını zorunlu kılar */
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Üzerine gelince hafif yükselme efekti */
+}
+
+.card-price {
+  color: #ff0000; /* Görseldeki kırmızı fiyat rengi */
+  font-weight: bold;
+  font-style: italic;
+}
+
+.course-description {
+  /* Butonu aşağıda tutmak için boşluğu doldurur */
+  margin: 20px 0;
+  font-size: 0.9rem;
+  overflow-y: auto;
+}
+
+.delete-btn {
+  margin-top: auto; /* Butonu kartın altına yapıştırır */
+  padding: 5px 5px;
+  background-color: #5d28a2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.delete-btn:hover {
+  background-color: #4b1f7a;
+}
+
+.course-create-form {
+  max-width: 500px;
+  margin: 0 auto 40px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #c8b6b6;
+  display: flex;
+  flex-direction: column;
+  height: 450px;
+}
+
+.create-area {
+  margin: 5px 0;
+  padding: 4px;
+  background-color: #f4f7f6;
+}
+
+.create-button {
+  margin-top: auto;
+  padding: 10px 5px;
+  font-size: 1rem;
+  color: white;
+  background-color: darkslategray;
+  border: none;
+  border-radius: 5px;
+}
